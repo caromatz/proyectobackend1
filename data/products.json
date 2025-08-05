@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "title": "Zapatillas Deportivas",
+    "description": "Zapatillas cómodas para correr",
+    "code": "ZD123",
+    "price": 12000,
+    "status": true,
+    "stock": 30,
+    "category": "Calzado",
+    "thumbnails": ["img/zapatillas1.jpg", "img/zapatillas2.jpg"]
+  },
+  {
+    "id": "2",
+    "title": "Remera Algodón",
+    "description": "Remera básica de algodón para uso diario",
+    "code": "RA456",
+    "price": 3500,
+    "status": true,
+    "stock": 50,
+    "category": "Indumentaria",
+    "thumbnails": ["img/remera1.jpg"]
+  }
+]
